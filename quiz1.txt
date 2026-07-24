@@ -1,0 +1,2 @@
+1|what is the capital of  India?|delhi|chattisgarh|indore|rajasthan|A
+2|How do u start a comment in python?|//|#|##|/|B

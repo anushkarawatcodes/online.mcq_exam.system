@@ -1,0 +1,6 @@
+User: Anushka         | Marks: 0
+User: Annu            | Marks: 0
+User: Annu            | Marks: 2
+User: Vaidik          | Marks: 2
+User: VEDA            | Marks: 2
+User: Anushka         | Marks: 2

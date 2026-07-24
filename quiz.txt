@@ -1,0 +1,2 @@
+a1|How do you start a comment in Python?|//|/*|##|#|D
+2|Which operator is used for exponentation in Python?|^|**|//|%%|B
